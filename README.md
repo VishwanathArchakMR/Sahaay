@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/VishwanathArchakMR/VishwanathArchakMR/main/assets/sahaay.svg" width="100%" alt="Sahaay project banner" />
+
+[Developer portfolio](https://github.com/VishwanathArchakMR) · [Project atlas](https://github.com/VishwanathArchakMR/VishwanathArchakMR/blob/main/PROJECTS.md)
+
+</div>
+
 # Sahaay (ಸಹಾಯ / Sahaay)
 ### *A Privacy-Aware, Voice-First Windows AI Agent Engineered for Truthful Information Retrieval & Verified Computer Actions*
 
